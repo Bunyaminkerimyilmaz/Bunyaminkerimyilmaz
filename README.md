@@ -34,6 +34,8 @@
 
 ### 🧟 Last Haven: Day & Night
 
+![Last Haven concept art: a base by day and under zombie attack at night](last-haven-cover.png)
+
 **Top-down zombie shooter with base defense.** Loot, shop and build during the day, then protect your generator from hordes attacking from up to four directions. Survive 10 nights to be evacuated.
 
 - Six enemy types, including a boss, with target selection that depends on the enemy
@@ -44,6 +46,8 @@
 `Unity 6.3` `C#` `URP` `Cinemachine` `NavMesh` `PC` · Private repository
 
 ### 📈 New Investor
+
+![New Investor concept art: news headlines moving a stock price](new-investor-cover.png)
 
 **Stock market simulation.** Read the news, buy and sell shares, and grow your portfolio one trading day at a time.
 
